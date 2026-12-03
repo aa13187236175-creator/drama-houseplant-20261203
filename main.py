@@ -7,6 +7,8 @@ houseplant to /output/entry.txt (gate: 1 to 140 characters).
 
 import os
 
+# Gate: 1 to 140 characters, one line in the plant's own voice,
+# about the neglect itself.
 LINE = ("Three weeks without water and you call THIS care? I am "
         "photosynthesizing out of sheer spite now.")
 
